@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Italiana", "Bodoni Moda", Georgia, serif;
+  --font-serif-accent: "Bodoni Moda", "Italiana", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-cream: #F6F1EE;
+  --color-blush: #F4CDCA;
+  --color-blush-soft: #F7DCD9;
+  --color-coral: #F26C63;
+  --color-coral-dark: #E05950;
+  --color-slate-ink: #1D2129;
+  --color-slate-muted: #5C626E;
+  --color-slate-card: #7B7F94;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F1EE;
+    color: #1D2129;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F6F1EE;
+    color: #1D2129;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}

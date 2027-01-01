@@ -1,0 +1,6 @@
+{
+  "name": "Shree Salon",
+  "description": "Luxury beauty salon in Delhi offering hair straightening, skin care, waxing, face makeovers, bridal makeup, curated beauty packages, and expert stylists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
